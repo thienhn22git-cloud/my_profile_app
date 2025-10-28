@@ -1,16 +1,30 @@
-# my_profile_app
+Personal Profile App
+A clean, simple, and responsive personal profile (or portfolio) app built with Flutter. It's designed to showcase personal information, a profile picture, a list of skills, and clickable social media links.
 
-A new Flutter project.
+This project was created as a learning exercise to practice fundamental Flutter layout widgets and state management with provider.
+✨ Features
+Shows profile picture, name, and bio.
 
-## Getting Started
+Displays a responsive grid of skills (using Wrap).
 
-This project is a starting point for a Flutter application.
+Provides clickable ListTiles for social links (GitHub, LinkedIn, etc.).
 
-A few resources to get you started if this is your first Flutter project:
+Dark Mode Toggle: Easily switch between light and dark themes.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Responsive Layout: The content is centered and constrained on wider screens (tablets/web) for better readability.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🎯 Project Goal
+This app was built to learn and practice fundamental Flutter concepts:
+
+Basic layout widgets (Column, Card, ListTile, CircleAvatar).
+
+Simple state management using provider (for the theme toggle).
+
+Creating a clean, responsive UI that adapts to different screen sizes.
+
+🛠️ Tech Stack & Packages
+Flutter & Dart
+
+provider: For simple state management (managing the theme).
+
+url_launcher: To open external social media links.
